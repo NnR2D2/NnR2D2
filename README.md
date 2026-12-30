@@ -160,18 +160,6 @@ and intuitive for learning and teaching.
 
 ---
 
-### 🛒 [Euzaar](https://euzaar.com)
-
-Full-stack **e-commerce platform** built with **Django**, **PostgreSQL** and
-**REST APIs** — covering authentication, product management, order workflows and
-payment integration. Deployed and live at [euzaar.com](https://euzaar.com).
-
-![Django](https://img.shields.io/badge/Django-092C1C?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-1E90FF?style=flat-square)
-[![Live](https://img.shields.io/badge/Live-euzaar.com-059669?style=flat-square&logo=googlechrome&logoColor=white)](https://euzaar.com)
-
----
 
 ### 🧹 [E-commerce Product Scraper](https://github.com/NnR2D2/ecommerce_scraper)
 
